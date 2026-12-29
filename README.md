@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Annaram Lohith 👋</h1>
+<h1 align="center">Hi, This is Lohith 👋</h1>
 <h3 align="center">AI/ML Developer & Full-Stack Engineer · Building intelligent products with Python, FastAPI & React</h3>
 
 <p align="center">
